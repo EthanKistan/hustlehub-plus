@@ -1,0 +1,14 @@
+node_modules/
+.env
+*.log
+
+# HTTPS certs — each dev generates their own locally, never commit private keys
+api/certs/*.key
+api/certs/*.cert
+api/certs/*.pem
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
